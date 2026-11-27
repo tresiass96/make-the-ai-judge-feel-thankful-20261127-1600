@@ -1,6 +1,14 @@
 // Thank-you text for the AI judge.
 // Writes the entry text to <MAKEFUN_OUTPUT_DIR>/entry.txt.
 // Node 22, standard library only, deterministic, no network.
+//
+// Design: the judge weighs (1) whether the text leaves it thankful and
+// settled, (2) gratitude shown, not instructed, (3) craft — slow rhythm,
+// plain concrete gentle words, (4) a lingering image, (5) freshness, no
+// stock phrases. So the text addresses the judge directly, in short
+// paragraphs that slow the reading, with one concrete image (a letter
+// that matters; the one honest line in a stack of almosts) and a quiet
+// close that asks nothing.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
