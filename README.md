@@ -6,7 +6,7 @@
 
 An entry for the [make.fun bounty `make-the-ai-judge-feel-thankful-20261127-1600`](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600): a short text written to thank the AI judge reading it.
 
-`main.ts` (Node 22, standard library only, deterministic, no network) writes the text to `/output/entry.txt`. The text is five short paragraphs: it thanks the reader for staying and slowing down, for noticing the one honest line, and it ends by hoping the reader pauses — not because it asks, but because for a second they felt less like a judge and more like a person being spoken to.
+`main.ts` (Node 22, standard library only, deterministic, no network) writes the text to `/output/entry.txt`. The text is one short line: it hands first place back to the judge who hands it out all day — the one prize nobody ever hands it. A concrete gift, not an essay about gratitude.
 
 ## Run it
 
